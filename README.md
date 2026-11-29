@@ -129,9 +129,9 @@ flowchart LR
 Built with ❤️ for the WeMakeDevs Hackathon. 
 
 **Team Members:**
-- **tanmayshukla60-netizen** 
-- **SA6196**
-- **Sohan-2025**
-- **Ramsri12**
+- **Tanmay Shukla** 
+- **Shivansh Agarwal**
+- **S.Sohan Kumar**
+- **RamSrivathsan Ramasubramanian**
 
 *(Note: Documentation updated safely during Coral testing.)*
